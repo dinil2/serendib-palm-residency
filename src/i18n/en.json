@@ -1,0 +1,152 @@
+{
+  "nav": {
+    "home": "Home",
+    "rooms": "Rooms",
+    "amenities": "Amenities",
+    "dining": "Dining",
+    "gallery": "Gallery",
+    "offers": "Offers",
+    "guestInfo": "Guest Info",
+    "location": "Location",
+    "contact": "Contact",
+    "bookNow": "Book Now",
+    "callUs": "Call",
+    "whatsapp": "WhatsApp",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu"
+  },
+  "hero": {
+    "bookStay": "Book Your Stay",
+    "exploreRooms": "Explore Rooms",
+    "scroll": "Scroll",
+    "pauseHint": "Hold to pause"
+  },
+  "booking": {
+    "checkIn": "Check-In",
+    "checkOut": "Check-Out",
+    "guests": "Guests",
+    "roomType": "Room Type",
+    "anyRoom": "Any Available Room",
+    "checkAvailability": "Check Availability",
+    "whatsappHint": "Instant reply on WhatsApp · Best Direct Rate",
+    "errorDates": "Check-out date must be after check-in date.",
+    "guestSingular": "Guest",
+    "guestPlural": "Guests"
+  },
+  "about": {
+    "eyebrow": "Our Story · Since {{year}}"
+  },
+  "rooms": {
+    "eyebrow": "Accommodations",
+    "heading": "Restful rooms framed by hill-country mist.",
+    "subheading": "Every room includes complimentary Sri Lankan breakfast, 24/7 hot water, crisp cotton linen, and high-speed fibre Wi-Fi.",
+    "filterAll": "All Rooms",
+    "filterCouple": "Couples (1–2)",
+    "filterFamily": "Families (3–4)",
+    "filterExecutive": "Suites",
+    "from": "From",
+    "perNight": "/ night",
+    "viewDetails": "View Room",
+    "bookThisRoom": "Book This Room on WhatsApp",
+    "maxGuests": "Up to {{count}} guests",
+    "features": "Room Features",
+    "inclusions": "Included with Your Stay",
+    "scrollHint": "Scroll to explore all rooms →"
+  },
+  "amenities": {
+    "eyebrow": "Comfort & Care",
+    "heading": "Everything you need for an effortless Kandy stay.",
+    "tabs": {
+      "all": "All Amenities",
+      "essentials": "Essentials",
+      "comfort": "Comfort",
+      "services": "Services"
+    }
+  },
+  "dining": {
+    "eyebrow": "Taste of Ceylon",
+    "breakfastLabel": "Breakfast",
+    "restaurantLabel": "Restaurant",
+    "roomServiceLabel": "Room Service",
+    "signatureTitle": "Signature Dishes",
+    "menuButtonOpen": "Explore Sample Menu & LKR Prices",
+    "menuButtonClose": "Hide Sample Menu",
+    "downloadMenu": "Print / Save Menu",
+    "dietaryTitle": "Dietary Care"
+  },
+  "gallery": {
+    "eyebrow": "Visual Journal",
+    "heading": "A glimpse into life on Rajapihilla Ridge.",
+    "tabs": {
+      "all": "All",
+      "rooms": "Rooms",
+      "dining": "Dining",
+      "views": "Views",
+      "facilities": "Facilities"
+    }
+  },
+  "experiences": {
+    "eyebrow": "Curated Local Tours",
+    "heading": "Discover Kandy with people who call it home.",
+    "subheading": "Vetted drivers, fair local prices, and zero commission traps — arranged effortlessly from our front desk.",
+    "enquire": "Enquire on WhatsApp",
+    "nearbyEyebrow": "Right Around Us",
+    "nearbyHeading": "Nearby Landmarks & Travel Times"
+  },
+  "offers": {
+    "eyebrow": "Direct Offers & Packages",
+    "heading": "Thoughtful packages for unhurried hill-country stays.",
+    "directCta": "Book Direct on WhatsApp"
+  },
+  "testimonials": {
+    "eyebrow": "Guest Voices",
+    "heading": "Warm words from travellers across the globe.",
+    "basedOn": "Based on {{count}} verified reviews"
+  },
+  "guestInfo": {
+    "eyebrow": "Before You Arrive",
+    "heading": "Everything you need to know.",
+    "subheading": "Clear check-in times, honest policies, airport transfer rates, and local tips so your arrival in Kandy is smooth.",
+    "tabs": {
+      "checkin": "Check-In & Out",
+      "policies": "Policies",
+      "accessibility": "Facilities & Access",
+      "gettingHere": "Getting Here",
+      "tips": "Travel Tips",
+      "faq": "FAQs",
+      "emergency": "Emergency Contacts"
+    }
+  },
+  "location": {
+    "eyebrow": "Find Us",
+    "heading": "Quietly nestled above Kandy Lake.",
+    "getDirections": "Get Directions on Google Maps",
+    "tukTukTitle": "Tip for Tuk-Tuk Drivers"
+  },
+  "contact": {
+    "eyebrow": "Reservations & Enquiries",
+    "heading": "Speak directly with our Kandy front desk.",
+    "subheading": "Ask about availability, airport pickups, family stays, or dietary requests — we respond quickly.",
+    "name": "Full Name",
+    "email": "Email Address",
+    "phone": "Phone / WhatsApp",
+    "checkIn": "Preferred Check-In",
+    "checkOut": "Preferred Check-Out",
+    "message": "Your Message",
+    "submit": "Send Enquiry",
+    "sending": "Sending...",
+    "successTitle": "Ayubowan! Your enquiry is on its way.",
+    "successBody": "Our front desk in Kandy has received your message and will reply shortly. For an immediate answer, tap WhatsApp.",
+    "sendAnother": "Send Another Message"
+  },
+  "footer": {
+    "quickLinks": "Explore",
+    "newsletterTitle": "Hill-Country Dispatches",
+    "newsletterDesc": "Seasonal Kandy offers, Perahera dates, and direct-booking savings.",
+    "newsletterPlaceholder": "Your email address",
+    "newsletterButton": "Join",
+    "newsletterSuccess": "Thank you for subscribing!",
+    "craftedBy": "Website crafted by",
+    "rights": "All rights reserved."
+  }
+}

@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://serendib-palm-kandy.netlify.app/sitemap.xml
